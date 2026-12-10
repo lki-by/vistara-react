@@ -1,0 +1,197 @@
+/* ===== ADMIN: PERSEBARAN ALUMNI ===== */
+.adm-loc-member-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(109, 45, 56, 0.25), rgba(53, 62, 84, 0.25));
+  border: 1px solid var(--a-border-strong);
+  margin-bottom: 16px;
+}
+
+.adm-loc-member-preview img {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border: 1.5px solid var(--a-gold);
+  background: #141110;
+  flex: none;
+}
+
+.adm-loc-member-preview strong {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 20px;
+  color: var(--a-gold-bright);
+  line-height: 1.1;
+}
+
+.adm-loc-member-preview span {
+  display: block;
+  font-size: 12px;
+  color: var(--a-gold);
+  margin-top: 2px;
+}
+
+.adm-loc-status-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.adm-loc-status-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 12px;
+  border-radius: 11px;
+  border: 1px solid var(--a-border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--a-muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.adm-loc-status-btn:hover {
+  border-color: var(--a-border-strong);
+  color: var(--a-text);
+}
+
+.adm-loc-status-btn.active {
+  background: linear-gradient(135deg, var(--a-gold), #c09155);
+  border-color: transparent;
+  color: #1d1918;
+  font-weight: 600;
+}
+
+.adm-loc-minimap-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--a-border);
+  background: #0d1017;
+  margin-bottom: 14px;
+}
+
+.adm-loc-minimap {
+  width: 100%;
+  height: 210px;
+}
+
+.adm-loc-minimap .leaflet-tile-pane {
+  filter: invert(96%) hue-rotate(192deg) brightness(0.84) contrast(1.12) saturate(0.72);
+}
+
+.adm-loc-minimap-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  font-size: 11.5px;
+  color: var(--a-muted);
+  background: rgba(15, 13, 13, 0.85);
+  border-top: 1px solid var(--a-border);
+}
+
+.adm-loc-toggles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.adm-loc-toggle-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--a-border);
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.adm-loc-toggle-card.checked {
+  border-color: rgba(219, 181, 129, 0.45);
+  background: rgba(219, 181, 129, 0.08);
+}
+
+.adm-loc-toggle-card input {
+  margin-top: 3px;
+  accent-color: var(--a-gold);
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+.adm-loc-toggle-card b {
+  display: block;
+  font-size: 13px;
+  color: var(--a-text);
+  line-height: 1.25;
+}
+
+.adm-loc-toggle-card small {
+  display: block;
+  font-size: 11px;
+  color: var(--a-muted);
+  margin-top: 2px;
+}
+
+.adm-loc-row-member {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 190px;
+}
+
+.adm-loc-row-member img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border: 1px solid var(--a-border-strong);
+  flex: none;
+}
+
+.adm-loc-row-member b {
+  display: block;
+  font-size: 13.5px;
+  color: var(--a-gold-bright);
+  line-height: 1.2;
+}
+
+.adm-loc-row-member small {
+  display: block;
+  font-size: 11px;
+  color: var(--a-muted);
+}
+
+.adm-loc-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.adm-loc-setup-box {
+  border: 1px dashed rgba(251, 191, 36, 0.5);
+  background: linear-gradient(145deg, rgba(251, 191, 36, 0.08), rgba(20, 17, 16, 0.92));
+}
+
+@media (max-width: 720px) {
+  .adm-loc-status-group,
+  .adm-loc-toggles {
+    grid-template-columns: 1fr;
+  }
+}
